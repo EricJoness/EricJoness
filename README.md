@@ -1,21 +1,46 @@
-# Eric Jones Silva
+# Olá, sou Eric Jones Silva 👋
 
-Engenheiro de Dados Sênior e Arquiteto Python  
-Especialista em Automação, Arquiteturas Orientadas a Eventos e Engenharia de Sistemas Escaláveis
+Desenvolvedor Python com foco em **automação, RPA e arquitetura de software**. Crio bibliotecas, SDKs e APIs que resolvem problemas reais em cenários de automação corporativa.
 
 ---
 
-## Sobre mim
+## 🚀 Projetos em destaque
 
-Profissional com mais de 7 anos de experiência em engenharia de dados e desenvolvimento backend em ambientes AWS.
+| Repositório | O que faz |
+|---|---|
+| [bot-runner](https://github.com/EricJoness/bot-runner) | Executor de workflows YAML com CLI e integração ao bot-report-api |
+| [bot-report-api](https://github.com/EricJoness/bot-report-api) | API REST para centralizar status e métricas de execução de bots |
+| [botflow](https://github.com/EricJoness/botflow) | Orquestrador de steps com retry automático, hooks e plugins |
+| [yaml-workflow-engine](https://github.com/EricJoness/yaml-workflow-engine) | Engine que executa fluxos declarativos definidos em YAML |
+| [web-automation-core](https://github.com/EricJoness/web-automation-core) | Abstração de automação web com waits inteligentes sobre Selenium |
 
-Atuo no desenvolvimento de sistemas robustos, frameworks reutilizáveis e camadas de abstração em Python, com foco em:
+---
 
-- Arquiteturas orientadas a eventos
-- Construção de pipelines ETL/ELT escaláveis
-- Desenvolvimento de SDKs e frameworks de automação
-- Orquestração de fluxos e execução modular de tarefas
-- Infraestrutura como Código (Terraform)
-- Clean Architecture e Vertical Slice
+## 🔗 Como os projetos se conectam
 
-Tenho forte atuação em ambientes críticos de produção, priorizando qualidade de código, testabilidade, observabilidade e desacoplamento arquitetural.
+```
+bot-runner
+  ├── executa workflows via → yaml-workflow-engine
+  ├── orquestra steps via   → botflow
+  ├── automatiza web via    → web-automation-core
+  └── reporta resultados →   bot-report-api
+```
+
+O **bot-runner** é o ponto central: ele lê um arquivo YAML, executa o workflow e envia o resultado (sucesso/falha/duração) para o **bot-report-api**, que centraliza todas as métricas de execução. O **botflow** orquestra os steps individuais, o **yaml-workflow-engine** interpreta a definição YAML, e o **web-automation-core** abstrai as interações com o navegador.
+
+---
+
+## 🛠️ Stack principal
+
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-testes-green?logo=pytest)
+![GitHub Actions](https://img.shields.io/badge/CI-GitHub%20Actions-black?logo=github)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+
+---
+
+## 📫 Contato
+
+- **GitHub:** [github.com/EricJoness](https://github.com/EricJoness)
+- **E-mail:** ericjonsilva@outlook.com
